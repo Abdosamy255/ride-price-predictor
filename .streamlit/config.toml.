@@ -1,0 +1,33 @@
+[theme]
+# Theme colors - matching the dark aesthetic of the application
+primaryColor = "#7C3AED"                
+backgroundColor = "#08080F"              
+secondaryBackgroundColor = "#100E1A"    
+textColor = "#E8E4DC"                   
+font = "sans serif"
+
+[client]
+# Client-side settings
+showErrorDetails = true
+toolbarMode = "viewer"
+
+[logger]
+# Logging configuration
+level = "info"
+messageFormat = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+[server]
+# Server settings
+port = 8501
+headless = true
+runOnSave = true
+maxUploadSize = 200  # Maximum upload size in MB
+
+# Performance settings
+[runner]
+magicEnabled = true
+fastReruns = true
+
+# Browser settings
+[browser]
+gatherUsageStats = false
